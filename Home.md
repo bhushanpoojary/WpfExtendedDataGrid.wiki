@@ -1,10 +1,12 @@
 # WpfExtendedDataGrid
 
 .NET CLI
-      dotnet add package WpfExtendedDataGrid --version 4.8.2
+      dotnet add package WpfExtendedDataGrid --version 4.8.3
 
 Pacakage Manager
-      NuGet\Install-Package WpfExtendedDataGrid -Version 4.8.2
+      NuGet\Install-Package WpfExtendedDataGrid -Version 4.8.3
+
+[![Watch the video](https://img.youtube.com/vi/qHxFXlLXOEg/0.jpg)](https://www.youtube.com/watch?v=qHxFXlLXOEg)
 
 ## This grid has features like:
 
